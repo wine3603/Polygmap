@@ -65,5 +65,4 @@ If you find this code useful in your research, please consider citing our paper:
   journal={arXiv preprint arXiv:2510.12346},
   year={2025}
 }
-}
 ```
