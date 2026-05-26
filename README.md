@@ -56,7 +56,7 @@ rosrun humanoid_controllers stairClimbPlanner1.py
 ## Citing
 
 If you find this code useful in your research, please consider citing our paper:
-[Real-Time Polygonal Semantic Mapping for Humanoid Robot Stair Climbing](https://arxiv.org/abs/2411.01919)
+[PolygMap: A Perceptive Locomotion Framework for Humanoid Robot Stair Climbing](https://arxiv.org/abs/2510.12346)
 
 ```bash
 @article{li2025polygmap,
