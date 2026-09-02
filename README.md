@@ -1,3 +1,5 @@
+ICRA 2026 Paper: 
+
 Real-time and efficient polygonal mapping designed for humanoid robots.
 
 ## Demo
