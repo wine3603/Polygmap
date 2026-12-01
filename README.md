@@ -61,15 +61,13 @@ If you find this code useful in your research, please consider citing our paper:
 [PolygMap: A Perceptive Locomotion Framework for Humanoid Robot Stair Climbing](https://arxiv.org/abs/2510.12346)
 
 ```bash
-@INPROCEEDINGS{11696224,
+@INPROCEEDINGS{polygmap,
   author={Li, Bingquan and Wang, Ning and He, Zhicheng and Wu, Yucong and Zhang, Tianwei},
   booktitle={2026 IEEE International Conference on Robotics and Automation (ICRA)}, 
   title={PolygMap: A Perceptive Locomotion Framework for Humanoid Robot Stair Climbing}, 
   year={2026},
   volume={},
   number={},
-  pages={9066-9073},
-  keywords={Equations;Robots;Foot;Arrays;Humanoid robots;Stairs;Tagging;Planning;Timing;Planing},
-  doi={10.1109/ICRA57385.2026.11696224}}
+  pages={9066-9073}}
 }
 ```
