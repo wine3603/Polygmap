@@ -69,5 +69,4 @@ If you find this code useful in your research, please consider citing our paper:
   volume={},
   number={},
   pages={9066-9073}}
-}
 ```
